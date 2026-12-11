@@ -1,0 +1,302 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings — AI Smart Assistant</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="81cbe68df7116db6===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#D2BBFF',
+        'on-primary': '#3F008E',
+        'primary-container': '#7C3AED',
+        'on-primary-container': '#EDE0FF',
+        'secondary': '#B4C5FF',
+        'on-secondary': '#002A78',
+        'secondary-container': '#0053DB',
+        'on-secondary-container': '#CDD7FF',
+        'tertiary': '#7BD0FF',
+        'on-tertiary': '#00354A',
+        'tertiary-container': '#006E95',
+        'on-tertiary-container': '#CAEAFF',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#0D1322',
+        'on-background': '#DDE2F8',
+        'surface': '#0D1322',
+        'surface-dim': '#0D1322',
+        'surface-bright': '#33394A',
+        'surface-container-lowest': '#080E1D',
+        'surface-container-low': '#151B2B',
+        'surface-container': '#191F2F',
+        'surface-container-high': '#242A3A',
+        'surface-container-highest': '#2F3445',
+        'on-surface': '#DDE2F8',
+        'surface-variant': '#4A4455',
+        'on-surface-variant': '#CCC3D8',
+        'outline': '#958DA1',
+        'outline-variant': '#4A4455',
+        'inverse-surface': '#DDE2F8',
+        'inverse-on-surface': '#2A3040',
+        'inverse-primary': '#732EE4',
+        'success': '#6EE7B7',
+        'on-success': '#064E3B',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '28px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Radio Canada Big"', 'sans-serif'],
+        'body': ['"Radio Canada Big"', 'sans-serif'],
+        'label': ['"Radio Canada Big"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@500;600;700&amp;family=Radio+Canada+Big:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface-container-lowest text-on-surface font-body antialiased">
+  <div class="min-h-screen bg-surface text-on-surface flex flex-col max-w-md mx-auto relative">
+
+    <!-- Top Header -->
+    <header class="sticky top-0 z-20 bg-surface/95 border-b border-outline-variant/40 px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <div class="w-9 h-9 rounded-md bg-surface-container-high text-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">settings</span>
+        </div>
+        <h1 data-design-text-token="title-md" class="font-headline text-title-md text-on-surface leading-tight">Settings</h1>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-lg pb-24 flex flex-col gap-section">
+
+      <!-- User Profile Section -->
+      <section aria-label="User profile" class="rounded-xl bg-surface-container p-gutter-lg border border-outline-variant/40 flex items-center gap-gutter-lg">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBHLCxuxaljqiplxT6th5e45rj1UjWqO1esgUYEPYe-N2UqFmv92U0WavHX2XU16WmnXDE5X3MGCacoa2whT3cr9UY3Q9CtDQ0ye4K61o9VN9yeu6gqCEGs7Nd6zhqEuqLCvmrXef21DG8nTH-RqNtmX6cwhMGPtyzadRr8Fi5VpsSM6mKhJHmulJERsNA5JGlhN7T6_8qK5BEWi7lCyH9x4yyawWSnXROIzpWQDh2ufarzZOs" alt="Maya Lin profile photo" class="w-16 h-16 rounded-full object-cover border-2 border-primary shrink-0" data-stitch-original-src="f439b2e3e1ba652d===../../images/user_avatar.jpg">
+        <div class="flex-1 min-w-0 flex flex-col gap-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface truncate">Maya Lin</h2>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-0.5 rounded-full bg-primary-container text-on-primary-container shrink-0">Pro</span>
+          </div>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant truncate">maya.lin@studio.io</span>
+        </div>
+        <button type="button" aria-label="Edit profile" class="w-9 h-9 rounded-full bg-surface-container-high text-on-surface-variant hover:text-on-surface flex items-center justify-center shrink-0 transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit</span>
+        </button>
+      </section>
+
+      <!-- Theme Settings -->
+      <section aria-labelledby="theme-heading" class="flex flex-col gap-gutter-md">
+        <h2 id="theme-heading" data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant px-gutter-xs">Theme Settings</h2>
+
+        <div class="rounded-xl bg-surface-container border border-outline-variant/40 divide-y divide-outline-variant/30">
+          <!-- Dark Mode Toggle -->
+          <!-- COMPONENT: toggle-description -->
+          <label data-component-id="toggle-description" data-component-type="toggle" data-component-variant="with-description" class="flex items-center justify-between gap-gutter-lg p-gutter-lg cursor-pointer">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <span class="material-symbols-outlined text-primary text-title-lg shrink-0" aria-hidden="true">dark_mode</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Dark Theme</span>
+                <span data-design-text-token="body-sm" id="dark-theme-desc" class="font-body text-body-sm text-on-surface-variant">Deep navy &amp; obsidian surfaces</span>
+              </div>
+            </div>
+            <button type="button" role="switch" aria-checked="true" aria-describedby="dark-theme-desc" class="toggle-switch relative inline-flex h-7 w-12 shrink-0 cursor-pointer items-center rounded-full bg-primary-container p-1 transition-colors duration-state-change ease-state-change">
+              <span class="translate-x-5 inline-block h-5 w-5 rounded-full bg-on-primary-container transition-transform duration-state-change ease-state-change"></span>
+            </button>
+          </label>
+
+          <!-- Accent Color Picker Row -->
+          <div class="p-gutter-lg flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-secondary text-title-lg shrink-0" aria-hidden="true">palette</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Accent Color</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Purple &amp; Electric Blue</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-6 h-6 rounded-full bg-primary-container ring-2 ring-primary ring-offset-2 ring-offset-surface-container" aria-label="Purple accent selected"></span>
+              <span class="w-6 h-6 rounded-full bg-secondary-container" aria-label="Electric blue accent"></span>
+              <span class="w-6 h-6 rounded-full bg-tertiary-container" aria-label="Cyan accent"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Privacy Settings -->
+      <section aria-labelledby="privacy-heading" class="flex flex-col gap-gutter-md">
+        <h2 id="privacy-heading" data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant px-gutter-xs">Privacy Settings</h2>
+
+        <div class="rounded-xl bg-surface-container border border-outline-variant/40 divide-y divide-outline-variant/30">
+          <!-- Save History Toggle -->
+          <label data-component-id="toggle-description" data-component-type="toggle" data-component-variant="with-description" class="flex items-center justify-between gap-gutter-lg p-gutter-lg cursor-pointer">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <span class="material-symbols-outlined text-tertiary text-title-lg shrink-0" aria-hidden="true">shield</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Local History Only</span>
+                <span data-design-text-token="body-sm" id="local-history-desc" class="font-body text-body-sm text-on-surface-variant">Keep prompts stored on this device</span>
+              </div>
+            </div>
+            <button type="button" role="switch" aria-checked="true" aria-describedby="local-history-desc" class="toggle-switch relative inline-flex h-7 w-12 shrink-0 cursor-pointer items-center rounded-full bg-primary-container p-1 transition-colors duration-state-change ease-state-change">
+              <span class="translate-x-5 inline-block h-5 w-5 rounded-full bg-on-primary-container transition-transform duration-state-change ease-state-change"></span>
+            </button>
+          </label>
+
+          <!-- Clear History Action -->
+          <button type="button" class="w-full p-gutter-lg flex items-center justify-between gap-gutter-md text-left hover:bg-surface-container-high transition-colors duration-state-change rounded-b-xl">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-error text-title-lg shrink-0" aria-hidden="true">delete_outline</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-error font-medium">Clear Conversation History</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Remove saved chats and notes</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-on-surface-variant text-title-md" aria-hidden="true">chevron_right</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- About Application -->
+      <section aria-labelledby="about-heading" class="flex flex-col gap-gutter-md">
+        <h2 id="about-heading" data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant px-gutter-xs">About Application</h2>
+
+        <div class="rounded-xl bg-surface-container border border-outline-variant/40 divide-y divide-outline-variant/30">
+          <div class="p-gutter-lg flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-on-surface-variant text-title-lg shrink-0" aria-hidden="true">info</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">App Version</span>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">v2.4.0</span>
+          </div>
+          <div class="p-gutter-lg flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-on-surface-variant text-title-lg shrink-0" aria-hidden="true">memory</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">AI Engine</span>
+            </div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-tertiary">Obsidian Core v2</span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom Navigation Bar (Shared Shell) -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-0 right-0 max-w-md mx-auto z-30 bg-surface-container-lowest border-t border-outline-variant/40 px-gutter-sm py-gutter-sm grid grid-cols-5 items-center">
+      <a href="../home/Home.html" class="flex flex-col items-center justify-center gap-1 py-gutter-xs rounded-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+        <span class="px-gutter-md py-0.5 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">home</span>
+        </span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Home</span>
+      </a>
+      <a href="../ai-chat/AIChat.html" class="flex flex-col items-center justify-center gap-1 py-gutter-xs rounded-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+        <span class="px-gutter-md py-0.5 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat_bubble</span>
+        </span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Chat</span>
+      </a>
+      <a href="../study-notes/StudyNotes.html" class="flex flex-col items-center justify-center gap-1 py-gutter-xs rounded-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+        <span class="px-gutter-md py-0.5 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu_book</span>
+        </span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Notes</span>
+      </a>
+      <a href="../text-summarizer/TextSummarizer.html" class="flex flex-col items-center justify-center gap-1 py-gutter-xs rounded-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+        <span class="px-gutter-md py-0.5 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">summarize</span>
+        </span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Summarize</span>
+      </a>
+      <a href="Settings.html" aria-current="page" class="flex flex-col items-center justify-center gap-1 py-gutter-xs rounded-lg text-primary">
+        <span class="px-gutter-md py-0.5 rounded-full bg-primary-container/30 flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">settings</span>
+        </span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">Settings</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      document.querySelectorAll('.toggle-switch').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const isChecked = btn.getAttribute('aria-checked') === 'true';
+          const next = !isChecked;
+          btn.setAttribute('aria-checked', String(next));
+          const thumb = btn.querySelector('span');
+          if (next) {
+            btn.classList.remove('bg-surface-container-highest', 'border', 'border-outline-variant');
+            btn.classList.add('bg-primary-container');
+            thumb.classList.remove('translate-x-0', 'bg-on-surface-variant');
+            thumb.classList.add('translate-x-5', 'bg-on-primary-container');
+          } else {
+            btn.classList.remove('bg-primary-container');
+            btn.classList.add('bg-surface-container-highest', 'border', 'border-outline-variant');
+            thumb.classList.remove('translate-x-5', 'bg-on-primary-container');
+            thumb.classList.add('translate-x-0', 'bg-on-surface-variant');
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,279 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Notes — AI Smart Assistant</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="81cbe68df7116db6===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#D2BBFF',
+        'on-primary': '#3F008E',
+        'primary-container': '#7C3AED',
+        'on-primary-container': '#EDE0FF',
+        'secondary': '#B4C5FF',
+        'on-secondary': '#002A78',
+        'secondary-container': '#0053DB',
+        'on-secondary-container': '#CDD7FF',
+        'tertiary': '#7BD0FF',
+        'on-tertiary': '#00354A',
+        'tertiary-container': '#006E95',
+        'on-tertiary-container': '#CAEAFF',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#0D1322',
+        'on-background': '#DDE2F8',
+        'surface': '#0D1322',
+        'surface-dim': '#0D1322',
+        'surface-bright': '#33394A',
+        'surface-container-lowest': '#080E1D',
+        'surface-container-low': '#151B2B',
+        'surface-container': '#191F2F',
+        'surface-container-high': '#242A3A',
+        'surface-container-highest': '#2F3445',
+        'on-surface': '#DDE2F8',
+        'surface-variant': '#4A4455',
+        'on-surface-variant': '#CCC3D8',
+        'outline': '#958DA1',
+        'outline-variant': '#4A4455',
+        'inverse-surface': '#DDE2F8',
+        'inverse-on-surface': '#2A3040',
+        'inverse-primary': '#732EE4',
+        'success': '#6EE7B7',
+        'on-success': '#064E3B',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '28px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Radio Canada Big"', 'sans-serif'],
+        'body': ['"Radio Canada Big"', 'sans-serif'],
+        'label': ['"Radio Canada Big"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@500;600;700&amp;family=Radio+Canada+Big:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface-container-lowest text-on-surface font-body antialiased">
+  <div class="min-h-screen bg-surface text-on-surface flex flex-col max-w-md mx-auto relative">
+
+    <!-- Top Header -->
+    <header class="sticky top-0 z-20 bg-surface/95 border-b border-outline-variant/40 px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <div class="w-9 h-9 rounded-md bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu_book</span>
+        </div>
+        <div class="flex flex-col">
+          <h1 data-design-text-token="title-md" class="font-headline text-title-md text-on-surface leading-tight">Study Notes</h1>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Structured topic outlines</span>
+        </div>
+      </div>
+      <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-md py-gutter-xs rounded-full bg-surface-container-high text-secondary">4 Sections</span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-lg pb-24 flex flex-col gap-section">
+
+      <!-- Topic Input & Generate Section -->
+      <section aria-label="Create study notes" class="rounded-xl bg-surface-container p-gutter-lg border border-outline-variant/40 flex flex-col gap-gutter-md">
+        <!-- COMPONENT: input-field-text -->
+        <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="w-full flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Study Topic</span>
+          <input id="topic-input" type="text" value="Photosynthesis &amp; Light Reactions" placeholder="Enter any subject or chapter..." aria-describedby="topic-hint" class="w-full rounded-md bg-surface-container-lowest border border-outline-variant/60 px-gutter-lg py-gutter-md text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors duration-state-change">
+          <span id="topic-hint" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Includes core concepts, definitions, and review questions.</span>
+        </label>
+
+        <!-- Format Selector Chips -->
+        <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Note format">
+          <button type="button" class="px-gutter-md py-gutter-xs rounded-full bg-primary-container/30 border border-primary/50 text-primary font-label text-label-md">
+            <span data-design-text-token="label-md">Outline</span>
+          </button>
+          <button type="button" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Key Terms</span>
+          </button>
+          <button type="button" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Exam Prep</span>
+          </button>
+        </div>
+
+        <!-- Generate Notes Button -->
+        <!-- COMPONENT: button-with-icon -->
+        <button id="generate-notes-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-primary-container text-on-primary-container font-label text-label-lg hover:bg-inverse-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary active:scale-95 transition-transform duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">auto_awesome</span>
+          <span data-design-text-token="label-lg">Generate Notes</span>
+        </button>
+      </section>
+
+      <!-- Organized Study Notes Output -->
+      <section aria-labelledby="notes-output-heading" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-md">
+          <h2 id="notes-output-heading" data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Organized Notes</h2>
+          <button type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-surface-container-high text-on-surface font-label text-label-md hover:bg-surface-container-highest transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">content_copy</span>
+            <span data-design-text-token="label-md">Copy All</span>
+          </button>
+        </div>
+
+        <!-- Note Block 1: Overview -->
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="w-full rounded-xl bg-surface-container p-gutter-lg border border-outline-variant/40 flex flex-col gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h3 id="note-topic-title" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">1. Core Overview</h3>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-tertiary">Summary</span>
+          </header>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+            Photosynthesis converts light energy into chemical energy (glucose) inside plant chloroplasts, releasing oxygen as a byproduct.
+          </p>
+        </article>
+
+        <!-- Note Block 2: Two Stages -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="w-full rounded-xl bg-surface-container p-gutter-lg border border-outline-variant/40 flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">2. Two Key Stages</h3>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">Process</span>
+          </header>
+          <ul class="flex flex-col gap-gutter-sm">
+            <li class="rounded-md bg-surface-container-low p-gutter-md flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-primary">Light-Dependent Reactions</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Occur in thylakoid membranes; split water molecules and produce ATP, NADPH, and O₂.</span>
+            </li>
+            <li class="rounded-md bg-surface-container-low p-gutter-md flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-secondary">Calvin Cycle (Light-Independent)</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Occurs in the stroma; uses ATP and NADPH to fix CO₂ into 3-carbon sugars.</span>
+            </li>
+          </ul>
+        </article>
+
+        <!-- Note Block 3: Key Vocabulary -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="w-full rounded-xl bg-surface-container p-gutter-lg border border-outline-variant/40 flex flex-col gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">3. Key Terms</h3>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">Vocabulary</span>
+          </header>
+          <div class="flex flex-col gap-gutter-xs">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              <strong class="text-on-surface font-semibold">Chlorophyll:</strong> Pigment that absorbs blue and red wavelengths.
+            </p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              <strong class="text-on-surface font-semibold">Stomata:</strong> Leaf pores regulating CO₂ intake and water vapor.
+            </p>
+          </div>
+        </article>
+
+      </section>
+
+    </main>
+
+    <!-- Bottom Navigation Bar (Shared Shell) -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-0 right-0 max-w-md mx-auto z-30 bg-surface-container-lowest border-t border-outline-variant/40 px-gutter-sm py-gutter-sm grid grid-cols-5 items-center">
+      <a href="../home/Home.html" class="flex flex-col items-center justify-center gap-1 py-gutter-xs rounded-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+        <span class="px-gutter-md py-0.5 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">home</span>
+        </span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Home</span>
+      </a>
+      <a href="../ai-chat/AIChat.html" class="flex flex-col items-center justify-center gap-1 py-gutter-xs rounded-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+        <span class="px-gutter-md py-0.5 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat_bubble</span>
+        </span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Chat</span>
+      </a>
+      <a href="StudyNotes.html" aria-current="page" class="flex flex-col items-center justify-center gap-1 py-gutter-xs rounded-lg text-primary">
+        <span class="px-gutter-md py-0.5 rounded-full bg-primary-container/30 flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">menu_book</span>
+        </span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">Notes</span>
+      </a>
+      <a href="../text-summarizer/TextSummarizer.html" class="flex flex-col items-center justify-center gap-1 py-gutter-xs rounded-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+        <span class="px-gutter-md py-0.5 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">summarize</span>
+        </span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Summarize</span>
+      </a>
+      <a href="../settings/Settings.html" class="flex flex-col items-center justify-center gap-1 py-gutter-xs rounded-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+        <span class="px-gutter-md py-0.5 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">settings</span>
+        </span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Settings</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('generate-notes-btn');
+      const input = document.getElementById('topic-input');
+      const heading = document.getElementById('notes-output-heading');
+
+      if (btn && input && heading) {
+        btn.addEventListener('click', function () {
+          const val = input.value.trim();
+          if (val) {
+            heading.textContent = 'Notes: ' + val;
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

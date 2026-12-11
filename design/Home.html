@@ -1,0 +1,277 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home — AI Smart Assistant</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="81cbe68df7116db6===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#D2BBFF',
+        'on-primary': '#3F008E',
+        'primary-container': '#7C3AED',
+        'on-primary-container': '#EDE0FF',
+        'secondary': '#B4C5FF',
+        'on-secondary': '#002A78',
+        'secondary-container': '#0053DB',
+        'on-secondary-container': '#CDD7FF',
+        'tertiary': '#7BD0FF',
+        'on-tertiary': '#00354A',
+        'tertiary-container': '#006E95',
+        'on-tertiary-container': '#CAEAFF',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#0D1322',
+        'on-background': '#DDE2F8',
+        'surface': '#0D1322',
+        'surface-dim': '#0D1322',
+        'surface-bright': '#33394A',
+        'surface-container-lowest': '#080E1D',
+        'surface-container-low': '#151B2B',
+        'surface-container': '#191F2F',
+        'surface-container-high': '#242A3A',
+        'surface-container-highest': '#2F3445',
+        'on-surface': '#DDE2F8',
+        'surface-variant': '#4A4455',
+        'on-surface-variant': '#CCC3D8',
+        'outline': '#958DA1',
+        'outline-variant': '#4A4455',
+        'inverse-surface': '#DDE2F8',
+        'inverse-on-surface': '#2A3040',
+        'inverse-primary': '#732EE4',
+        'success': '#6EE7B7',
+        'on-success': '#064E3B',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '28px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Radio Canada Big"', 'sans-serif'],
+        'body': ['"Radio Canada Big"', 'sans-serif'],
+        'label': ['"Radio Canada Big"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@500;600;700&amp;family=Radio+Canada+Big:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface-container-lowest text-on-surface font-body antialiased">
+  <div class="min-h-screen bg-surface text-on-surface flex flex-col max-w-md mx-auto relative">
+
+    <!-- Top App Header -->
+    <header class="px-page-margin pt-gutter-xl pb-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAEyi7kTxoixplJOdh6gQ3pDaiwSakePS0oOy-BHqvBvq-7ZjgwR2O7iSm253Mb5f0zkFZcgYbEAaJGjENxyO-NAB8RJiLm3XPuP0esM2sUTEyHpE9MLnw9KHql3uF53JAmx7gVEKAePiZi7VbtuLvQ_sXBZjLvHIJPLcpUH4d2_hp06xv2wVpHRzEWUun8fxIAHJVAUnwX6bvyflgnEZzoO0Hd5YjI-GPtVDWGkF-xbQ" alt="AI Smart Assistant logo" class="w-10 h-10 rounded-md object-cover border border-outline-variant/50 shrink-0" data-stitch-original-src="f0c71ab3d0f689e9===../../images/app_logo.jpg">
+        <div class="flex flex-col">
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-on-surface leading-tight">AI Smart Assistant</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-tertiary">Obsidian Core v2</span>
+        </div>
+      </div>
+      <a href="../settings/Settings.html" aria-label="Account profile" class="w-10 h-10 rounded-full overflow-hidden border border-outline-variant/60 shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBHLCxuxaljqiplxT6th5e45rj1UjWqO1esgUYEPYe-N2UqFmv92U0WavHX2XU16WmnXDE5X3MGCacoa2whT3cr9UY3Q9CtDQ0ye4K61o9VN9yeu6gqCEGs7Nd6zhqEuqLCvmrXef21DG8nTH-RqNtmX6cwhMGPtyzadRr8Fi5VpsSM6mKhJHmulJERsNA5JGlhN7T6_8qK5BEWi7lCyH9x4yyawWSnXROIzpWQDh2ufarzZOs" alt="Maya Lin profile" class="w-full h-full object-cover" data-stitch-original-src="f439b2e3e1ba652d===../../images/user_avatar.jpg">
+      </a>
+    </header>
+
+    <!-- Main Scrollable Content -->
+    <main class="flex-1 px-page-margin pb-24 flex flex-col gap-section">
+
+      <!-- Welcome Message -->
+      <section aria-labelledby="welcome-heading" class="flex flex-col gap-gutter-xs pt-gutter-xs">
+        <h1 id="welcome-heading" data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-md-mobile" class="font-headline text-display-md-mobile text-on-surface text-balance">Good morning, Maya</h1>
+        <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">Choose a tool below to chat, build study notes, or condense long text.</p>
+      </section>
+
+      <!-- Core AI Tools -->
+      <section aria-label="AI Tools" class="flex flex-col gap-gutter-md">
+        <!-- AI Chat Assistant Card -->
+        <!-- COMPONENT: card-interactive -->
+        <a href="../ai-chat/AIChat.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="w-full rounded-xl bg-surface-container p-gutter-lg border border-outline-variant/40 hover:bg-surface-container-high transition-colors duration-state-change flex items-center gap-gutter-lg">
+          <div class="w-12 h-12 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">chat_bubble</span>
+          </div>
+          <div class="flex-1 min-w-0 flex flex-col gap-gutter-xs">
+            <div class="flex items-center gap-gutter-sm">
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">AI Chat Assistant</h2>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-0.5 rounded-full bg-primary-container/25 text-primary">Fast</span>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">Ask questions, brainstorm ideas, or get step-by-step explanations.</p>
+          </div>
+          <span class="material-symbols-outlined text-on-surface-variant text-title-lg shrink-0" aria-hidden="true">chevron_right</span>
+        </a>
+
+        <!-- Study Notes Generator Card -->
+        <!-- COMPONENT: card-interactive -->
+        <a href="../study-notes/StudyNotes.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="w-full rounded-xl bg-surface-container p-gutter-lg border border-outline-variant/40 hover:bg-surface-container-high transition-colors duration-state-change flex items-center gap-gutter-lg">
+          <div class="w-12 h-12 rounded-lg bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">menu_book</span>
+          </div>
+          <div class="flex-1 min-w-0 flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Study Notes Generator</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">Turn any topic into organized outlines, key terms, and review questions.</p>
+          </div>
+          <span class="material-symbols-outlined text-on-surface-variant text-title-lg shrink-0" aria-hidden="true">chevron_right</span>
+        </a>
+
+        <!-- Text Summarizer Card -->
+        <!-- COMPONENT: card-interactive -->
+        <a href="../text-summarizer/TextSummarizer.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="w-full rounded-xl bg-surface-container p-gutter-lg border border-outline-variant/40 hover:bg-surface-container-high transition-colors duration-state-change flex items-center gap-gutter-lg">
+          <div class="w-12 h-12 rounded-lg bg-tertiary-container text-on-tertiary-container flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">summarize</span>
+          </div>
+          <div class="flex-1 min-w-0 flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Text Summarizer</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">Paste articles or long documents to extract clear key takeaways.</p>
+          </div>
+          <span class="material-symbols-outlined text-on-surface-variant text-title-lg shrink-0" aria-hidden="true">chevron_right</span>
+        </a>
+      </section>
+
+      <!-- Recent Activity Section -->
+      <section aria-labelledby="recent-heading" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-md">
+          <h2 id="recent-heading" data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Recent Activity</h2>
+          <a href="../ai-chat/AIChat.html" data-design-text-token="label-md" class="font-label text-label-md text-primary hover:underline">View all</a>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <!-- Activity Item 1 -->
+          <a href="../study-notes/StudyNotes.html" class="rounded-lg bg-surface-container-low p-gutter-md border border-outline-variant/30 hover:bg-surface-container transition-colors duration-state-change flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <div class="w-9 h-9 rounded-md bg-secondary-container/25 text-secondary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu_book</span>
+              </div>
+              <div class="min-w-0 flex flex-col">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface truncate">Photosynthesis &amp; Light Reactions</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Study Notes • 4 sections</span>
+              </div>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-outline tabular-nums shrink-0">18m ago</span>
+          </a>
+
+          <!-- Activity Item 2 -->
+          <a href="../text-summarizer/TextSummarizer.html" class="rounded-lg bg-surface-container-low p-gutter-md border border-outline-variant/30 hover:bg-surface-container transition-colors duration-state-change flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <div class="w-9 h-9 rounded-md bg-tertiary-container/30 text-tertiary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">summarize</span>
+              </div>
+              <div class="min-w-0 flex flex-col">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface truncate">Q3 Mobile Accessibility Report</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Summary • 72% shorter</span>
+              </div>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-outline tabular-nums shrink-0">2h ago</span>
+          </a>
+
+          <!-- Activity Item 3 -->
+          <a href="../ai-chat/AIChat.html" class="rounded-lg bg-surface-container-low p-gutter-md border border-outline-variant/30 hover:bg-surface-container transition-colors duration-state-change flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <div class="w-9 h-9 rounded-md bg-primary-container/25 text-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat_bubble</span>
+              </div>
+              <div class="min-w-0 flex flex-col">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface font-medium truncate">How neural networks learn</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">AI Chat • 6 messages</span>
+              </div>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-outline tabular-nums shrink-0">Yesterday</span>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom Navigation Bar (Shared Shell) -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-0 right-0 max-w-md mx-auto z-30 bg-surface-container-lowest border-t border-outline-variant/40 px-gutter-sm py-gutter-sm grid grid-cols-5 items-center">
+      <a href="Home.html" aria-current="page" class="flex flex-col items-center justify-center gap-1 py-gutter-xs rounded-lg text-primary">
+        <span class="px-gutter-md py-0.5 rounded-full bg-primary-container/30 flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+        </span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">Home</span>
+      </a>
+      <a href="../ai-chat/AIChat.html" class="flex flex-col items-center justify-center gap-1 py-gutter-xs rounded-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+        <span class="px-gutter-md py-0.5 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat_bubble</span>
+        </span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Chat</span>
+      </a>
+      <a href="../study-notes/StudyNotes.html" class="flex flex-col items-center justify-center gap-1 py-gutter-xs rounded-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+        <span class="px-gutter-md py-0.5 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu_book</span>
+        </span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Notes</span>
+      </a>
+      <a href="../text-summarizer/TextSummarizer.html" class="flex flex-col items-center justify-center gap-1 py-gutter-xs rounded-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+        <span class="px-gutter-md py-0.5 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">summarize</span>
+        </span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Summarize</span>
+      </a>
+      <a href="../settings/Settings.html" class="flex flex-col items-center justify-center gap-1 py-gutter-xs rounded-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+        <span class="px-gutter-md py-0.5 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">settings</span>
+        </span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Settings</span>
+      </a>
+    </nav>
+
+  </div>
+
+
+</body></html>

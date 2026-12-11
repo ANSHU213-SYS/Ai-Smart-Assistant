@@ -1,0 +1,337 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Chat — AI Smart Assistant</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="81cbe68df7116db6===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#D2BBFF',
+        'on-primary': '#3F008E',
+        'primary-container': '#7C3AED',
+        'on-primary-container': '#EDE0FF',
+        'secondary': '#B4C5FF',
+        'on-secondary': '#002A78',
+        'secondary-container': '#0053DB',
+        'on-secondary-container': '#CDD7FF',
+        'tertiary': '#7BD0FF',
+        'on-tertiary': '#00354A',
+        'tertiary-container': '#006E95',
+        'on-tertiary-container': '#CAEAFF',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#0D1322',
+        'on-background': '#DDE2F8',
+        'surface': '#0D1322',
+        'surface-dim': '#0D1322',
+        'surface-bright': '#33394A',
+        'surface-container-lowest': '#080E1D',
+        'surface-container-low': '#151B2B',
+        'surface-container': '#191F2F',
+        'surface-container-high': '#242A3A',
+        'surface-container-highest': '#2F3445',
+        'on-surface': '#DDE2F8',
+        'surface-variant': '#4A4455',
+        'on-surface-variant': '#CCC3D8',
+        'outline': '#958DA1',
+        'outline-variant': '#4A4455',
+        'inverse-surface': '#DDE2F8',
+        'inverse-on-surface': '#2A3040',
+        'inverse-primary': '#732EE4',
+        'success': '#6EE7B7',
+        'on-success': '#064E3B',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '28px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Radio Canada Big"', 'sans-serif'],
+        'body': ['"Radio Canada Big"', 'sans-serif'],
+        'label': ['"Radio Canada Big"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@500;600;700&amp;family=Radio+Canada+Big:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface-container-lowest text-on-surface font-body antialiased">
+  <div class="min-h-screen bg-surface text-on-surface flex flex-col max-w-md mx-auto relative">
+
+    <!-- Top Header -->
+    <header class="sticky top-0 z-20 bg-surface/95 border-b border-outline-variant/40 px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <div class="w-9 h-9 rounded-md bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">auto_awesome</span>
+        </div>
+        <div class="flex flex-col">
+          <h1 data-design-text-token="title-md" class="font-headline text-title-md text-on-surface leading-tight">AI Chat</h1>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-tertiary">Smart Assistant • Ready</span>
+        </div>
+      </div>
+
+      <!-- Conversation History Access -->
+      <!-- COMPONENT: button-icon-ghost -->
+      <button id="history-toggle-btn" data-component-id="button-icon-ghost" data-component-type="button" data-component-variant="icon" type="button" aria-label="Conversation history" aria-expanded="false" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md h-10 rounded-full bg-surface-container-high text-on-surface hover:bg-surface-container-highest focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">history</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">History</span>
+      </button>
+    </header>
+
+    <!-- Collapsible Conversation History Drawer -->
+    <section id="history-panel" aria-label="Recent conversations" class="hidden bg-surface-container-low border-b border-outline-variant/40 px-page-margin py-gutter-md flex flex-col gap-gutter-sm">
+      <div class="flex items-center justify-between">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Recent Conversations</span>
+        <button id="history-close-btn" type="button" aria-label="Close history" class="text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="flex flex-col gap-gutter-xs">
+        <button type="button" class="w-full text-left px-gutter-md py-gutter-sm rounded-md bg-surface-container text-on-surface flex items-center justify-between gap-gutter-sm">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm truncate">How neural networks learn</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary shrink-0">Active</span>
+        </button>
+        <button type="button" class="w-full text-left px-gutter-md py-gutter-sm rounded-md hover:bg-surface-container text-on-surface-variant flex items-center justify-between gap-gutter-sm transition-colors duration-state-change">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm truncate">Weekly meal prep plan for beginners</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-outline shrink-0">2d ago</span>
+        </button>
+        <button type="button" class="w-full text-left px-gutter-md py-gutter-sm rounded-md hover:bg-surface-container text-on-surface-variant flex items-center justify-between gap-gutter-sm transition-colors duration-state-change">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm truncate">Python async/await explained</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-outline shrink-0">4d ago</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Chat Message Interface -->
+    <main id="chat-feed" class="flex-1 px-page-margin pt-gutter-lg pb-40 flex flex-col gap-gutter-lg">
+
+      <!-- Timestamp Divider -->
+      <div class="flex justify-center">
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-outline px-gutter-md py-gutter-xs rounded-full bg-surface-container-low tabular-nums">Today, 9:04 AM</span>
+      </div>
+
+      <!-- User Message Bubble -->
+      <div class="flex justify-end">
+        <div class="max-w-[82%] rounded-2xl rounded-br-sm bg-primary-container text-on-primary-container px-gutter-lg py-gutter-md">
+          <p data-design-text-token="body-md" class="font-body text-body-md text-pretty">
+            Can you explain how neural networks learn in simple terms?
+          </p>
+        </div>
+      </div>
+
+      <!-- AI Response Card 1 -->
+      <!-- COMPONENT: card-action -->
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="w-full rounded-xl bg-surface-container p-gutter-lg border border-outline-variant/40 flex flex-col gap-gutter-md">
+        <header class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">auto_awesome</span>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Simple Breakdown</h2>
+          </div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-tertiary">AI Response</span>
+        </header>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">
+            Think of a neural network like practicing free throws with a coach:
+          </p>
+          <ul class="flex flex-col gap-gutter-sm text-body-md text-on-surface-variant">
+            <li class="flex items-start gap-gutter-sm">
+              <span class="w-1.5 h-1.5 rounded-full bg-secondary mt-2 shrink-0"></span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant"><strong class="text-on-surface font-semibold">1. Guess:</strong> It looks at an example and makes a prediction.</span>
+            </li>
+            <li class="flex items-start gap-gutter-sm">
+              <span class="w-1.5 h-1.5 rounded-full bg-secondary mt-2 shrink-0"></span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant"><strong class="text-on-surface font-semibold">2. Measure:</strong> It checks how far off the guess was from the right answer.</span>
+            </li>
+            <li class="flex items-start gap-gutter-sm">
+              <span class="w-1.5 h-1.5 rounded-full bg-secondary mt-2 shrink-0"></span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant"><strong class="text-on-surface font-semibold">3. Adjust:</strong> It tweaks its internal weights slightly so the next guess is closer.</span>
+            </li>
+          </ul>
+        </div>
+
+        <footer class="flex items-center gap-gutter-sm pt-gutter-xs">
+          <button type="button" class="copy-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-surface-container-high text-on-surface font-label text-label-md hover:bg-surface-container-highest transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">content_copy</span>
+            <span data-design-text-token="label-md">Copy</span>
+          </button>
+          <a href="../study-notes/StudyNotes.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-secondary-container/30 text-secondary font-label text-label-md hover:bg-secondary-container/45 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">menu_book</span>
+            <span data-design-text-token="label-md">Save as Notes</span>
+          </a>
+        </footer>
+      </article>
+
+      <!-- User Follow-up -->
+      <div class="flex justify-end">
+        <div class="max-w-[82%] rounded-2xl rounded-br-sm bg-primary-container text-on-primary-container px-gutter-lg py-gutter-md">
+          <p data-design-text-token="body-md" class="font-body text-body-md text-pretty">
+            What is a real-world example I use every day?
+          </p>
+        </div>
+      </div>
+
+      <!-- AI Response Card 2 -->
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="w-full rounded-xl bg-surface-container p-gutter-lg border border-outline-variant/40 flex flex-col gap-gutter-md">
+        <header class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-secondary text-title-lg" aria-hidden="true">lightbulb</span>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Everyday Example</h2>
+          </div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-tertiary">AI Response</span>
+        </header>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+          Your phone&#39;s camera uses a neural network to recognize faces and separate the subject from the background for Portrait Mode in real time.
+        </p>
+      </article>
+
+    </main>
+
+    <!-- Docked Chat Input Bar -->
+    <div class="fixed bottom-16 left-0 right-0 max-w-md mx-auto z-20 bg-surface/95 px-page-margin py-gutter-md border-t border-outline-variant/30">
+      <form id="chat-form" class="flex items-center gap-gutter-sm bg-surface-container-lowest border border-outline-variant/60 rounded-full pl-gutter-lg pr-gutter-xs py-gutter-xs focus-within:border-primary transition-colors duration-state-change">
+        <input id="chat-input" type="text" placeholder="Message AI Smart Assistant..." aria-label="Message AI Smart Assistant" class="flex-1 bg-transparent border-none text-body-md text-on-surface placeholder:text-outline focus:ring-0 p-0">
+        <!-- COMPONENT: button-icon -->
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="submit" aria-label="Send message" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary-container text-on-primary-container hover:bg-inverse-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary active:scale-95 transition-transform duration-state-change ease-state-change shrink-0">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_upward</span>
+        </button>
+      </form>
+    </div>
+
+    <!-- Bottom Navigation Bar (Shared Shell) -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-0 right-0 max-w-md mx-auto z-30 bg-surface-container-lowest border-t border-outline-variant/40 px-gutter-sm py-gutter-sm grid grid-cols-5 items-center">
+      <a href="../home/Home.html" class="flex flex-col items-center justify-center gap-1 py-gutter-xs rounded-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+        <span class="px-gutter-md py-0.5 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">home</span>
+        </span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Home</span>
+      </a>
+      <a href="AIChat.html" aria-current="page" class="flex flex-col items-center justify-center gap-1 py-gutter-xs rounded-lg text-primary">
+        <span class="px-gutter-md py-0.5 rounded-full bg-primary-container/30 flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">chat_bubble</span>
+        </span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">Chat</span>
+      </a>
+      <a href="../study-notes/StudyNotes.html" class="flex flex-col items-center justify-center gap-1 py-gutter-xs rounded-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+        <span class="px-gutter-md py-0.5 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu_book</span>
+        </span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Notes</span>
+      </a>
+      <a href="../text-summarizer/TextSummarizer.html" class="flex flex-col items-center justify-center gap-1 py-gutter-xs rounded-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+        <span class="px-gutter-md py-0.5 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">summarize</span>
+        </span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Summarize</span>
+      </a>
+      <a href="../settings/Settings.html" class="flex flex-col items-center justify-center gap-1 py-gutter-xs rounded-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+        <span class="px-gutter-md py-0.5 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">settings</span>
+        </span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Settings</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      const historyBtn = document.getElementById('history-toggle-btn');
+      const historyCloseBtn = document.getElementById('history-close-btn');
+      const historyPanel = document.getElementById('history-panel');
+      const chatForm = document.getElementById('chat-form');
+      const chatInput = document.getElementById('chat-input');
+      const chatFeed = document.getElementById('chat-feed');
+
+      function toggleHistory() {
+        const isHidden = historyPanel.classList.contains('hidden');
+        historyPanel.classList.toggle('hidden', !isHidden);
+        historyBtn.setAttribute('aria-expanded', String(isHidden));
+      }
+
+      if (historyBtn) historyBtn.addEventListener('click', toggleHistory);
+      if (historyCloseBtn) historyCloseBtn.addEventListener('click', toggleHistory);
+
+      if (chatForm && chatInput && chatFeed) {
+        chatForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const text = chatInput.value.trim();
+          if (!text) return;
+
+          const userWrap = document.createElement('div');
+          userWrap.className = 'flex justify-end';
+          userWrap.innerHTML = '<div class="max-w-[82%] rounded-2xl rounded-br-sm bg-primary-container text-on-primary-container px-gutter-lg py-gutter-md"><p data-design-text-token="body-md" class="font-body text-body-md text-pretty"></p></div>';
+          userWrap.querySelector('p').textContent = text;
+          chatFeed.appendChild(userWrap);
+
+          chatInput.value = '';
+
+          const aiCard = document.createElement('article');
+          aiCard.className = 'w-full rounded-xl bg-surface-container p-gutter-lg border border-outline-variant/40 flex flex-col gap-gutter-sm';
+          aiCard.innerHTML = '<header class="flex items-center justify-between gap-gutter-sm"><div class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">auto_awesome</span><h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">AI Response</h2></div><span data-design-text-token="label-sm" class="font-label text-label-sm text-tertiary">Just now</span></header><p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">Here is a concise explanation tailored to your question. You can ask follow-ups or save this directly into Study Notes.</p>';
+          chatFeed.appendChild(aiCard);
+          window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,262 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Text Summarizer — AI Smart Assistant</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="81cbe68df7116db6===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#D2BBFF',
+        'on-primary': '#3F008E',
+        'primary-container': '#7C3AED',
+        'on-primary-container': '#EDE0FF',
+        'secondary': '#B4C5FF',
+        'on-secondary': '#002A78',
+        'secondary-container': '#0053DB',
+        'on-secondary-container': '#CDD7FF',
+        'tertiary': '#7BD0FF',
+        'on-tertiary': '#00354A',
+        'tertiary-container': '#006E95',
+        'on-tertiary-container': '#CAEAFF',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#0D1322',
+        'on-background': '#DDE2F8',
+        'surface': '#0D1322',
+        'surface-dim': '#0D1322',
+        'surface-bright': '#33394A',
+        'surface-container-lowest': '#080E1D',
+        'surface-container-low': '#151B2B',
+        'surface-container': '#191F2F',
+        'surface-container-high': '#242A3A',
+        'surface-container-highest': '#2F3445',
+        'on-surface': '#DDE2F8',
+        'surface-variant': '#4A4455',
+        'on-surface-variant': '#CCC3D8',
+        'outline': '#958DA1',
+        'outline-variant': '#4A4455',
+        'inverse-surface': '#DDE2F8',
+        'inverse-on-surface': '#2A3040',
+        'inverse-primary': '#732EE4',
+        'success': '#6EE7B7',
+        'on-success': '#064E3B',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '28px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Radio Canada Big"', 'sans-serif'],
+        'body': ['"Radio Canada Big"', 'sans-serif'],
+        'label': ['"Radio Canada Big"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@500;600;700&amp;family=Radio+Canada+Big:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface-container-lowest text-on-surface font-body antialiased">
+  <div class="min-h-screen bg-surface text-on-surface flex flex-col max-w-md mx-auto relative">
+
+    <!-- Top Header -->
+    <header class="sticky top-0 z-20 bg-surface/95 border-b border-outline-variant/40 px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <div class="w-9 h-9 rounded-md bg-tertiary-container text-on-tertiary-container flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">summarize</span>
+        </div>
+        <div class="flex flex-col">
+          <h1 data-design-text-token="title-md" class="font-headline text-title-md text-on-surface leading-tight">Text Summarizer</h1>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Condense articles &amp; docs</span>
+        </div>
+      </div>
+      <span id="word-count-badge" data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-md py-gutter-xs rounded-full bg-surface-container-high text-tertiary tabular-nums">86 words</span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-lg pb-24 flex flex-col gap-section">
+
+      <!-- Large Text Input Area -->
+      <section aria-label="Source text input" class="rounded-xl bg-surface-container p-gutter-lg border border-outline-variant/40 flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <label for="source-textarea" data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Source Text</label>
+          <button id="clear-text-btn" type="button" class="text-label-md font-label text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Clear</span>
+          </button>
+        </div>
+
+        <textarea id="source-textarea" rows="6" placeholder="Paste an article, email, or meeting transcript here..." class="w-full rounded-md bg-surface-container-lowest border border-outline-variant/60 p-gutter-md text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-1 focus:ring-primary outline-none resize-none transition-colors duration-state-change">Mobile accessibility improves usability for everyone, not only people with permanent disabilities. High-contrast text, clear touch targets of at least 48dp, and predictable navigation reduce cognitive load in bright sunlight or while commuting. Our Q3 audit across 14 Android screens showed that simplifying bottom navigation and increasing body line-height cut task completion time by 24% among first-time users.</textarea>
+
+        <!-- Summarize Button -->
+        <!-- COMPONENT: button-secondary -->
+        <button id="summarize-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-secondary-container text-on-secondary-container font-label text-label-lg hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-secondary active:scale-95 transition-transform duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">auto_awesome</span>
+          <span data-design-text-token="label-lg">Summarize Text</span>
+        </button>
+      </section>
+
+      <!-- Summary Output Section -->
+      <section aria-labelledby="summary-heading" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-md">
+          <h2 id="summary-heading" data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Summary Output</h2>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-md py-gutter-xs rounded-full bg-primary-container/25 text-primary tabular-nums">72% shorter</span>
+        </div>
+
+        <!-- Summary Card -->
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="w-full rounded-xl bg-surface-container p-gutter-lg border border-outline-variant/40 flex flex-col gap-gutter-md">
+          <div class="rounded-lg bg-surface-container-low p-gutter-md border border-outline-variant/30 flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-tertiary">TL;DR</span>
+            <p id="summary-tldr" data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">
+              Accessible mobile design speeds up tasks for all users—simplifying navigation and boosting contrast cut completion time by 24% in our Q3 audit.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Key Takeaways</span>
+            <ul class="flex flex-col gap-gutter-sm">
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-secondary text-title-md mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">High contrast and 48dp touch targets help users in everyday environments.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-secondary text-title-md mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Predictable navigation lowers cognitive effort for beginners.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-secondary text-title-md mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Q3 audit across 14 screens measured a 24% faster task flow.</span>
+              </li>
+            </ul>
+          </div>
+
+          <footer class="flex items-center gap-gutter-sm pt-gutter-xs">
+            <button type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-surface-container-high text-on-surface font-label text-label-md hover:bg-surface-container-highest transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">content_copy</span>
+              <span data-design-text-token="label-md">Copy Summary</span>
+            </button>
+          </footer>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- Bottom Navigation Bar (Shared Shell) -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-0 right-0 max-w-md mx-auto z-30 bg-surface-container-lowest border-t border-outline-variant/40 px-gutter-sm py-gutter-sm grid grid-cols-5 items-center">
+      <a href="../home/Home.html" class="flex flex-col items-center justify-center gap-1 py-gutter-xs rounded-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+        <span class="px-gutter-md py-0.5 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">home</span>
+        </span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Home</span>
+      </a>
+      <a href="../ai-chat/AIChat.html" class="flex flex-col items-center justify-center gap-1 py-gutter-xs rounded-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+        <span class="px-gutter-md py-0.5 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat_bubble</span>
+        </span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Chat</span>
+      </a>
+      <a href="../study-notes/StudyNotes.html" class="flex flex-col items-center justify-center gap-1 py-gutter-xs rounded-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+        <span class="px-gutter-md py-0.5 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu_book</span>
+        </span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Notes</span>
+      </a>
+      <a href="TextSummarizer.html" aria-current="page" class="flex flex-col items-center justify-center gap-1 py-gutter-xs rounded-lg text-primary">
+        <span class="px-gutter-md py-0.5 rounded-full bg-primary-container/30 flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">summarize</span>
+        </span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">Summarize</span>
+      </a>
+      <a href="../settings/Settings.html" class="flex flex-col items-center justify-center gap-1 py-gutter-xs rounded-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+        <span class="px-gutter-md py-0.5 rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">settings</span>
+        </span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Settings</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      const textarea = document.getElementById('source-textarea');
+      const wordBadge = document.getElementById('word-count-badge');
+      const clearBtn = document.getElementById('clear-text-btn');
+
+      function updateCount() {
+        const words = textarea.value.trim() ? textarea.value.trim().split(/\s+/).length : 0;
+        wordBadge.textContent = words + ' words';
+      }
+
+      if (textarea && wordBadge) {
+        textarea.addEventListener('input', updateCount);
+        updateCount();
+      }
+      if (clearBtn && textarea) {
+        clearBtn.addEventListener('click', function () {
+          textarea.value = '';
+          updateCount();
+          textarea.focus();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

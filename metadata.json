@@ -1,0 +1,6 @@
+{
+  "name": "AI Smart Assistant",
+  "description": "An AI-powered smart assistant featuring AI Chat, Study Notes Generator, Text Summarizer, and customizable Settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
